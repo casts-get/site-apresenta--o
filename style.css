@@ -1,0 +1,27 @@
+ .display-block{
+    background-color: rgb(226, 166, 203);
+    height: 30px;
+    text-align: center;
+
+ }
+ .primeira{
+background-color:rgb(231, 96, 179);
+    height: 30px;
+    text-align: center;
+
+ }
+.segunda{
+  background-color:rgb(226, 166, 203);
+   height: 30px;
+   text-align: center;
+}
+
+.terceira{
+    background-color: rgb(231, 96, 179);
+     height: 30px;
+     text-align: center;
+}
+.primeiro-link{
+    background-color: rgb(188, 96, 231);
+    
+}
